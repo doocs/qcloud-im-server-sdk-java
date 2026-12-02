@@ -64,6 +64,11 @@ public class CallbackCommand {
     public static final String C2C_CALLBACK_AFTER_SEND_MSG = "C2C.CallbackAfterSendMsg";
 
     /**
+     * 单聊消息编辑之后回调
+     */
+    public static final String C2C_CALLBACK_AFTER_MODIFY_MSG = "C2C.CallbackAfterModifyMsg";
+
+    /**
      * 单聊消息已读上报后回调
      */
     public static final String C2C_CALLBACK_AFTER_MSG_REPORT = "C2C.CallbackAfterMsgReport";
@@ -124,6 +129,11 @@ public class CallbackCommand {
      * 群内发言之后回调
      */
     public static final String GROUP_CALLBACK_AFTER_SEND_MSG = "Group.CallbackAfterSendMsg";
+
+    /**
+     * 群内消息编辑之后回调
+     */
+    public static final String GROUP_CALLBACK_AFTER_MODIFY_MSG = "Group.CallbackAfterModifyMsg";
 
     /**
      * 群组满员之后回调

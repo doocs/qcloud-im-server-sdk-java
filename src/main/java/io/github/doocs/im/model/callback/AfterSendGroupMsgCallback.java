@@ -58,6 +58,12 @@ public class AfterSendGroupMsgCallback implements Serializable {
     private Long msgSeq;
 
     /**
+     * 消息 ID，可用于消息编辑、撤回等操作
+     */
+    @JsonProperty("MsgId")
+    private String msgId;
+
+    /**
      * 消息发送的时间戳，对应后台 Server 时间
      */
     @JsonProperty("MsgTime")
@@ -185,6 +191,14 @@ public class AfterSendGroupMsgCallback implements Serializable {
 
     public void setMsgSeq(Long msgSeq) {
         this.msgSeq = msgSeq;
+    }
+
+    public String getMsgId() {
+        return msgId;
+    }
+
+    public void setMsgId(String msgId) {
+        this.msgId = msgId;
     }
 
     public Integer getMsgTime() {
